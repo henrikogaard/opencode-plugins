@@ -29,6 +29,8 @@ bun install
 bun run build
 ```
 
+> **Note:** Workspace dependency security overrides are defined in the root `package.json` and pinned in `bun.lock`; always install dependencies from the workspace root with `bun install` (or `bun install --frozen-lockfile` in CI) so those overrides are enforced.
+
 The desktop app reads GUI plugins from the global `opencode.json(c)` only. Add the package to your existing `plugins` array:
 
 ```jsonc
